@@ -528,9 +528,9 @@ checksum = "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
 
 [[package]]
 name = "sniparinject"
-version = "2.3.0"
+version = "3.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "addb1c84678c607358202f46d58d9de6383af080852ebce9d39876ede898e4f5"
+checksum = "395d39d9cbd1925ee36252fc1e3115c515b0b783368687809b882361326053d1"
 dependencies = [
  "chrono",
  "etherparse",
